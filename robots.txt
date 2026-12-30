@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://princekishore-ai.github.io/sitemap.xml
