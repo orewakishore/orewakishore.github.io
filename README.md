@@ -1,6 +1,6 @@
 # Kishore Veerasamy | Two Worlds
 
-Public portfolio: https://princekishore-ai.github.io/
+Public portfolio: https://orewakishore.github.io/
 
 ## Edit your website
 1. Open this repository on GitHub and select a file.
